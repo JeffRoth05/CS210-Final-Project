@@ -1,0 +1,7 @@
+**
+!src/
+!src/**
+!ui/
+!ui/**
+!data/
+!data/**

@@ -1,0 +1,9 @@
+node_id,parent_id,label,mode,required_count,course_id
+major,,Sample CS degree requirements,ALL,,
+core,major,Core courses,ALL,,
+core_150,core,CS 150,,,CS150
+core_160,core,CS 160,,,CS160
+core_210,core,CS 210,,,CS210
+math_choice,major,Choose one sample math/elective course,COUNT,1,
+choice_250,math_choice,CS 250,,,CS250
+choice_280,math_choice,CS 280,,,CS280

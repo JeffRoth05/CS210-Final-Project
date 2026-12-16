@@ -1,0 +1,51 @@
+FICTIONAL HISTORY
+Term | Course | Units | Grade | Title or source | Status
+SP24 | HIST 109 | 3.00 | CR | AP: United States History | Complete Course
+SP24 | HIST 110 | 3.00 | CR | AP: United States History | Complete Course
+FA24 | CS 150 | 0.00 | F | Fictional Valley College : COMP 11 | Complete Course
+SP25 | CS 150 | 3.00 | B- | Fictional Valley College : COMP 11 | Complete Course
+SP25 | CS 150L | 1.00 | A | Fictional Valley College : COMP 11L | Complete Course
+FA26 | MATH 150 | 4.00 | A- | Calculus I | Complete Course
+FA26 | STAT 250 | 3.00 | B | Statistical Principles and Practices | Complete Course
+FA26 | RWS 100 | 3.00 | B+ | Rhetoric of Written Argument | Complete Course
+SP27 | MATH 151 | 4.00 | IP | Calculus II | In Progress Course
+
+9 rows, 20 modeled earned units, 4 in progress. Entry FA26, first open FA27.
+
+Is this course history accurate?
+Confirm and generate plan
+
+Conditional, beyond four years | Fall 2030
+Fall 2026 (10 units)  MATH 150 [Entered credit], STAT 250 [Entered credit], RWS 100 [Entered credit]
+Spring 2027 (4 units)  MATH 151 [In progress]
+Fall 2027 (11 units)  STAT 350A [Planned], MATH 252 [Planned], CS 160 [Planned], CS 160L [Planned]
+Spring 2028 (15 units)  STAT 350B [Planned], MATH 254 [Planned], CS 210 [Planned], MATH 245 [Planned], COMM 103 [Planned]
+Fall 2028 (15 units)  STAT 551A [Planned], STAT 550 [Planned], ASTR 101 [Planned], RWS 200 [Planned], BIOL 100 [Planned]
+Spring 2029 (13 units)  STAT 551B [Planned], LING 572 [Planned], GEOG 324 [Planned], STAT 575 [Planned], ASTR 109 [Planned]
+Fall 2029 (15 units)  STAT 420 [Planned], STAT 580 [Planned], MUSIC 151 [Planned], SOC 101 [Planned], STAT 200 [Planned]
+Spring 2030 (15 units)  PHIL 101 [Planned], AFRAS 170A [Planned], AFRAS 170B [Planned], STAT 325 [Planned], ASTR 310 [Planned]
+Fall 2030 (12 units)  HUM 411 [Planned], STAT 410 [Planned], RWS 305W [Planned], STAT 520 [Planned]
+Projected total 120. Upper division 48. Residency 110. Independent issues 0.
+
+DELAY SCENARIO
+STAT 551A, earliest requested term SP29
+AFRAS 170A: Spring 2030 → Fall 2029
+ASTR 109: Spring 2029 → Fall 2028
+HUM 411: Fall 2030 → Spring 2030
+MUSIC 151: Fall 2029 → Spring 2029
+PHIL 101: Spring 2030 → Fall 2029
+SOC 101: Fall 2029 → Spring 2029
+STAT 551A: Fall 2028 → Fall 2029
+STAT 551B (downstream): Spring 2029 → Spring 2030
+STAT 580 (downstream): Fall 2029 → Fall 2030
+Original graduation Fall 2030 | Revised graduation Fall 2030
+Condition: Planned courses and IP enrollments assume a passing grade that meets each rule. Projected offerings depend on future sections.
+Condition: Confirm the program master plan, upper-division electives, admission to the major, and the three minimum 2.00 GPAs with SDSU.
+Condition: GE uses a modeled course path. Check substitutions, articulated credit, credit ceilings, campus residence, and the official degree evaluation.
+Condition: Named course sequence hints follow the supplied 2026–27 roadmap. A roadmap term is advisory.
+
+UNSUPPORTED PROGRAM
+Degree rules unavailable for Computer Science B.S., catalog 2026. Import and review are available.
+Proposed SDSU entry Fall 2026. Confirm or correct this term before generating the plan.
+Automatically selected first term for new courses: Fall 2027.
+History rows: 9. Confirmation enabled: False.

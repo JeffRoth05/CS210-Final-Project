@@ -1,0 +1,37 @@
+test_best_repeated_attempt_satisfies_minimum_grade_once (test_planner.PlannerCliTests.test_best_repeated_attempt_satisfies_minimum_grade_once) ... ok
+test_default_data_from_src_working_directory (test_planner.PlannerCliTests.test_default_data_from_src_working_directory) ... ok
+test_default_sample_audit_and_plan (test_planner.PlannerCliTests.test_default_sample_audit_and_plan) ... ok
+test_gui_server_serves_ui_and_planner_api (test_planner.PlannerCliTests.test_gui_server_serves_ui_and_planner_api) ... ok
+test_missing_input_fails_with_actionable_error (test_planner.PlannerCliTests.test_missing_input_fails_with_actionable_error) ... ok
+test_prerequisite_must_be_completed_in_an_earlier_term (test_planner.PlannerCliTests.test_prerequisite_must_be_completed_in_an_earlier_term) ... ok
+test_unit_cap_defers_course_to_later_term (test_planner.PlannerCliTests.test_unit_cap_defers_course_to_later_term) ... ok
+test_aliases_duplicate_credit_and_ap_california (test_review.ReviewWorkflow.test_aliases_duplicate_credit_and_ap_california) ... ok
+test_auto_first_semester_from_latest_enrollment (test_review.ReviewWorkflow.test_auto_first_semester_from_latest_enrollment) ... ok
+test_bad_rows_retained_and_cannot_confirm (test_review.ReviewWorkflow.test_bad_rows_retained_and_cannot_confirm) ... ok
+test_calculus_grade_and_retake_credit (test_review.ReviewWorkflow.test_calculus_grade_and_retake_credit) ... ok
+test_catalog_approved_exam_and_database_exclusion (test_review.ReviewWorkflow.test_catalog_approved_exam_and_database_exclusion) ... ok
+test_credit_uses_and_lab_pairings (test_review.ReviewWorkflow.test_credit_uses_and_lab_pairings) ... ok
+test_delayed_fall_chain_and_unchanged_baseline (test_review.ReviewWorkflow.test_delayed_fall_chain_and_unchanged_baseline) ... ok
+test_elective_and_database_preference (test_review.ReviewWorkflow.test_elective_and_database_preference) ... ok
+test_exact_review_rows_and_source_lines (test_review.ReviewWorkflow.test_exact_review_rows_and_source_lines) ... ok
+test_full_audit_import (test_review.ReviewWorkflow.test_full_audit_import) ... ok
+test_future_ip_and_decimal_units_reserve_room (test_review.ReviewWorkflow.test_future_ip_and_decimal_units_reserve_room) ... ok
+test_grade_controls_status_in_tab_and_pipe_tables (test_review.ReviewWorkflow.test_grade_controls_status_in_tab_and_pipe_tables) ... ok
+test_headerless_transcript_and_markdown_breaks (test_review.ReviewWorkflow.test_headerless_transcript_and_markdown_breaks) ... ok
+test_metadata_and_entry_override (test_review.ReviewWorkflow.test_metadata_and_entry_override) ... ok
+test_missing_header_and_distinct_offering_tiers (test_review.ReviewWorkflow.test_missing_header_and_distinct_offering_tiers) ... ok
+test_posted_calculus_and_external_history (test_review.ReviewWorkflow.test_posted_calculus_and_external_history) ... ok
+test_real_cycle_and_escapable_alternative (test_review.ReviewWorkflow.test_real_cycle_and_escapable_alternative) ... ok
+test_repeated_headers_formatting_and_unmatched_transfer (test_review.ReviewWorkflow.test_repeated_headers_formatting_and_unmatched_transfer) ... ok
+test_review_confirm_edit_replace_and_cancel (test_review.ReviewWorkflow.test_review_confirm_edit_replace_and_cancel) ... ok
+test_same_requirement_replacement (test_review.ReviewWorkflow.test_same_requirement_replacement) ... ok
+test_sample_on_time_and_independent_semester_invariants (test_review.ReviewWorkflow.test_sample_on_time_and_independent_semester_invariants) ... ok
+test_terminal_confirmation_gate (test_review.ReviewWorkflow.test_terminal_confirmation_gate) ... ok
+test_two_tabs_keep_their_own_histories (test_review.ReviewWorkflow.test_two_tabs_keep_their_own_histories) ... ok
+test_unsupported_and_missing_program_still_preview (test_review.ReviewWorkflow.test_unsupported_and_missing_program_still_preview) ... ok
+test_weak_cap_and_fixed_overload (test_review.ReviewWorkflow.test_weak_cap_and_fixed_overload) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 3.083s
+
+OK

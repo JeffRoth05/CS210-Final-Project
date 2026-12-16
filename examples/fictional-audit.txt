@@ -1,0 +1,48 @@
+Audit Results
+STATISTICS - EMPHASIS IN DATA SCIENCE
+Catalog Year
+2026
+Audit Result Details
+Requirement:
+*** LEGAL NAME ***
+Legal name on file:
+Fictional Example
+Requirement:
+*** GENERAL EDUCATION REQUIREMENTS ***
+Catalog Year 2025
+Requirement: *** 1. ENGLISH COMMUNICATION ***
+1A. English Composition
+FA25  RWS 100  3.0  CR
+AP : Fictional exam
+Requirement: *** UNIT, RESIDENCE AND GPA REQUIREMENTS ***
+Minimum units required for the Bachelor's degree - 120
+7.0UNITS EARNED
+IP = 3.0 UNITS
+NEEDS: 113.0 UNITS
+Requirement: *** MAJOR REQUIREMENTS ***
+Required Courses
+SP27  STAT 325  3.0  IP
+Example statistics course
+NEEDS:  6  COURSES
+Select from:
+STAT 350A, 350B, 410, 551A, 551B, 580 OR 585
+Requirement: **** ACADEMIC COURSEWORK ****
+FA24  ZZ 2T0111>U  0.0  F  >X
+Transfer: Fictional course
+FA25  RWS 100  3.0  CR
+AP : Fictional exam
+FA25  ZZ 110L  1.0  A-
+Fictional lab
+TOTAL UNITS EARNED
+(7.0UNITS EARNED)
+IP = 3.0 UNITS
+IN PROGRESS COURSES HAVE BEEN INCLUDED IN THIS
+EVALUATION.
+SP27  STAT 325  3.0  IP
+Example statistics course
+Requirement:
+*** DISCLAIMER ***
+-------------- EXCEPTIONS TO ACADEMIC PROGRAM --------------
+09/22/26 SAMPLE 110 TO FULFILL EXAMPLE 100
+IN PREPARATION FOR THE MAJOR.
+-------------- END OF EXCEPTIONS TO ACADEMIC PROGRAM --------------

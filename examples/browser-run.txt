@@ -1,0 +1,8 @@
+PASS  Original source order, copyable preview, cancel and blank import form
+PASS  Edit, replacement, fresh confirmation and nine semester cards
+PASS  Delay comparison, original restoration and browser print output
+PASS  Same-semester writing course substitution, offline typeface and mobile layout
+PASS  Unsupported major retains all rows and disables planning; no uncaught browser errors
+PASS  Search and add a course with a separately graded lab and review the revised history
+PASS  Confirm a full audit, open Fall 2027 course cards, and retain source requirements and exceptions
+PASS  Select Computer Science and open its official term-by-term roadmap

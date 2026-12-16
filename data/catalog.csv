@@ -1,0 +1,7 @@
+course_id,title,units,prerequisites,offered_terms,minimum_grade
+CS150,Sample Introduction to Programming,3,-,FALL|SPRING,C
+CS160,Sample Programming Fundamentals,3,CS150,FALL|SPRING,C
+CS210,Sample Data Structures,3,CS160,FALL|SPRING,C
+CS250,Sample Discrete Mathematics,3,CS160,FALL,C-
+CS280,Sample Computing Elective A,3,CS160,SPRING,C
+CS290,Sample Computing Elective B,3,CS160,FALL,C

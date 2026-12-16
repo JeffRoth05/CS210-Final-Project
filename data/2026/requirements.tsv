@@ -1,0 +1,95 @@
+id	parent	mode	count	label	target
+degree		ALL		Statistics B.S. with Emphasis in Data Science	
+prep	degree	ALL		Preparation for the major (35 units)	
+prep_MATH150	prep	COURSE		MATH150	MATH150
+prep_MATH151	prep	COURSE		MATH151	MATH151
+prep_MATH245	prep	COURSE		MATH245	MATH245
+prep_MATH252	prep	COURSE		MATH252	MATH252
+prep_MATH254	prep	COURSE		MATH254	MATH254
+prep_CS150	prep	COURSE		CS150	CS150
+prep_CS150L	prep	COURSE		CS150L	CS150L
+prep_CS160	prep	COURSE		CS160	CS160
+prep_CS160L	prep	COURSE		CS160L	CS160L
+prep_CS210	prep	COURSE		CS210	CS210
+prep_STAT200	prep	COURSE		STAT200	STAT200
+prep_STAT250	prep	COURSE		STAT250	STAT250
+core	degree	ALL		Individually required upper-division statistics	
+core_STAT325	core	COURSE		STAT325	STAT325
+core_STAT350A	core	COURSE		STAT350A	STAT350A
+core_STAT350B	core	COURSE		STAT350B	STAT350B
+core_STAT410	core	COURSE		STAT410	STAT410
+core_STAT551A	core	COURSE		STAT551A	STAT551A
+core_STAT551B	core	COURSE		STAT551B	STAT551B
+capstone	core	ANY	1	Statistical computing or machine learning	
+core_STAT580	capstone	COURSE		STAT580	STAT580
+core_STAT585	capstone	COURSE		STAT585	STAT585
+database	degree	ANY	1	Database course	
+database_STAT420	database	COURSE		STAT420	STAT420
+database_CS514	database	COURSE		CS514	CS514
+database_CS503	database	COURSE		CS503	CS503
+database_MIS380	database	COURSE		MIS380	MIS380
+language	degree	ANY	1	Computational language course	
+language_LING572	language	COURSE		LING572	LING572
+language_LING571	language	COURSE		LING571	LING571
+language_LING581	language	COURSE		LING581	LING581
+electives	degree	CHOOSE	3	Three 3-unit upper-division electives, subject to adviser approval	
+electives_STAT520	electives	COURSE		STAT520	STAT520
+electives_STAT550	electives	COURSE		STAT550	STAT550
+electives_STAT560	electives	COURSE		STAT560	STAT560
+electives_STAT575	electives	COURSE		STAT575	STAT575
+ge	degree	ALL		General Education (43-unit pattern)	
+comm	ge	ALL		1A, 1B, 1C: written, critical and oral communication	
+comm_RWS100	comm	COURSE		GE 1A · Written communication	RWS100
+comm_RWS200	comm	COURSE		GE 1B · Critical thinking and composition	RWS200
+comm_COMM103	comm	COURSE		GE 1C · Oral communication	COMM103
+quant	ge	ALL		2: quantitative reasoning	
+quant_MATH150	quant	COURSE		GE 2 · Quantitative reasoning	MATH150
+arts	ge	ALL		3A and 3B: arts and humanities	
+arts_MUSIC151	arts	COURSE		GE 3A · Arts	MUSIC151
+arts_PHIL101	arts	COURSE		GE 3B · Humanities	PHIL101
+social	ge	ANY	1	4: two social-science disciplines	
+hist_soc	social	ALL		Two distinct social-science disciplines	
+hist_socHIST109	hist_soc	COURSE		HIST109	HIST109
+hist_socSOC101	hist_soc	COURSE		SOC101	SOC101
+hist2_soc	social	ALL		Two distinct social-science disciplines	
+hist2_socHIST110	hist2_soc	COURSE		HIST110	HIST110
+hist2_socSOC101	hist2_soc	COURSE		SOC101	SOC101
+hist_gov	social	ALL		Two distinct social-science disciplines	
+hist_govHIST109	hist_gov	COURSE		HIST109	HIST109
+hist_govPOLS102	hist_gov	COURSE		POLS102	POLS102
+hist2_gov	social	ALL		Two distinct social-science disciplines	
+hist2_govHIST110	hist2_gov	COURSE		HIST110	HIST110
+hist2_govPOLS102	hist2_gov	COURSE		POLS102	POLS102
+gov_soc	social	ALL		Two distinct social-science disciplines	
+gov_socPOLS102	gov_soc	COURSE		POLS102	POLS102
+gov_socSOC101	gov_soc	COURSE		SOC101	SOC101
+pol_soc	social	ALL		Two distinct social-science disciplines	
+pol_socPOLS101	pol_soc	COURSE		POLS101	POLS101
+pol_socSOC101	pol_soc	COURSE		SOC101	SOC101
+sci	ge	ALL		5A, 5B and 5C: physical, biological and laboratory science	
+sci_ASTR101	sci	COURSE		GE 5A · Physical science	ASTR101
+sci_BIOL100	sci	COURSE		GE 5B · Biological science	BIOL100
+sci_ASTR109	sci	COURSE		GE 5C · Laboratory	ASTR109
+explore	ge	ALL		Upper-division GE: science, humanities and social science, including cultural diversity	
+explore_ASTR310	explore	COURSE		ASTR310	ASTR310
+explore_HUM411	explore	COURSE		HUM411	HUM411
+explore_GEOG324	explore	COURSE		GEOG324	GEOG324
+ethnic	ge	ANY	1	6: ethnic studies	
+ethnic_AFRAS170A	ethnic	COURSE		AFRAS170A	AFRAS170A
+ethnic_AFRAS170B	ethnic	COURSE		AFRAS170B	AFRAS170B
+ai	degree	ANY	1	American Institutions: one approved pair	
+historypair	ai	ALL		U.S. history sequence	
+historypair_HIST109	historypair	COURSE		HIST109	HIST109
+historypair_HIST110	historypair	COURSE		HIST110	HIST110
+politicspair	ai	ALL		U.S. and California government sequence	
+politicspair_POLS101	politicspair	COURSE		POLS101	POLS101
+politicspair_POLS102	politicspair	COURSE		POLS102	POLS102
+africanapair	ai	ALL		Africana studies U.S. history sequence	
+africanapair_AFRAS170A	africanapair	COURSE		AFRAS170A	AFRAS170A
+africanapair_AFRAS170B	africanapair	COURSE		AFRAS170B	AFRAS170B
+writing	degree	ALL		Graduation Writing Assessment, minimum C in the modeled path	
+writing_RWS305W	writing	COURSE		RWS305W	RWS305W
+california	degree	ANY	1	California state and local government	
+caAFRAS170B	california	LOCAL		AFRAS170B	AFRAS170B
+caPOLS102	california	LOCAL		POLS102	POLS102
+caHIST110	california	LOCAL		HIST110	HIST110

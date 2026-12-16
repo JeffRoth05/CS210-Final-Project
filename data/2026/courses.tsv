@@ -1,0 +1,71 @@
+id	title	units	prerequisite_groups	corequisite_groups	rule_grade	sequence_hint	seasons	offer_note	source
+MATH 140	College Algebra	3			PASS	1	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/MATH-140
+MATH 141	Precalculus	3	MATH140:C/@MATHPLACE		PASS	1	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/MATH-141
+MATH 124	Calculus for the Life Sciences	4	MATH141:C/@CALCPLACE		PASS	1	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/MATH-124
+MATH 150	Calculus I	4	MATH141:C/@CALCPLACE		C	1	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/MATH-150
+MATH 151	Calculus II	4	MATH150:C		C	2	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/MATH-151
+MATH 245	Discrete Mathematics	3	MATH150:C/MATH124:C		PASS	4	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/MATH-245
+MATH 252	Calculus III	4	MATH151:C		PASS	3	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/MATH-252
+MATH 254	Introduction to Linear Algebra	3	MATH151:C		PASS	4	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/MATH-254
+CS 150	Introductory Computer Programming	3		CS150L	PASS	1	FA,SP	Typical terms from supplied 2026–27 catalog extract: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+CS 150L	Introductory Computer Programming Laboratory	1		CS150	PASS	1	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/CS-150L
+CS 160	Intermediate Computer Programming	3	CS150	CS160L	PASS	2	FA,SP	Typical terms from supplied 2026–27 catalog extract: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+CS 160L	Intermediate Computer Programming Laboratory	1	CS150	CS160	PASS	2	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/CS-160L
+CS 210	Data Structures	3	CS160		PASS	3	FA,SP	Typical terms from supplied 2026–27 catalog extract: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+STAT 200	Introduction to Data Science with R	3			PASS	2	FA,SP	Typical terms from supplied 2026–27 catalog extract: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+STAT 250	Statistical Principles and Practices	3			PASS	1	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/STAT-250
+STAT 325	SAS Programming and Data Management	3	STAT250		PASS	5	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/STAT-325
+STAT 350A	Statistical Methods	3	STAT250		PASS	3	FA	Schedule mirror: FA26.	https://coursegrid.io/course/STAT-350A
+STAT 350B	Statistical Methods	3	STAT350A		PASS	4	SP	Schedule mirror: SP27.	https://coursegrid.io/course/STAT-350B
+STAT 410	Statistical Programming in Data Science	3	STAT350B,CS150		PASS	6	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/STAT-410
+STAT 551A	Probability and Mathematical Statistics	3	MATH252		PASS	5	FA	Schedule mirror: FA26.	https://coursegrid.io/course/STAT-551A
+STAT 551B	Probability and Mathematical Statistics	3	STAT551A		PASS	6	SP	Schedule mirror: SP27.	https://coursegrid.io/course/STAT-551B
+STAT 580	Statistical Computing	3	CS150,STAT350B,STAT551B		PASS	7	FA	Typical terms from supplied 2026–27 catalog extract: Fall	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+STAT 585	Statistical Machine Learning	3	STAT551B,CS150		PASS	7	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/STAT-585
+STAT 420	Data curation and management	3	STAT350B,CS150		PASS	7	FA	Schedule mirror: FA26.	https://coursegrid.io/course/STAT-420
+CS 503	Scientific Database Techniques	3	CS210,MATH245		PASS	7		No term-level evidence in the bundled snapshot.	https://coursegrid.io/course/CS-503
+CS 514	Database Theory and Implementation	3	CS210,MATH245		PASS	7	FA,SP	Typical terms from supplied 2026–27 catalog extract: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+MIS 180	Principles of Information Systems	3			PASS	2	FA,SP,SU	Typical terms from supplied 2026–27 catalog extract: Fall/Spring/Summer	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+MIS 380	Data Management Systems	3	MIS180,@FOWLER		PASS	7	FA,SP	Typical terms from supplied 2026–27 catalog extract: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+LING 571	Computational Corpus Linguistics	3	@JUNIOR		PASS	6	FA	Schedule mirror: FA26.	https://coursegrid.io/course/LING-571
+LING 572	Python Scripting for Social Science	3	@JUNIOR		PASS	6	SP	Schedule mirror: SP27.	https://coursegrid.io/course/LING-572
+CS 200	Introduction to Data Science and Python	4			PASS	4	SP	Schedule mirror: SP27.	https://coursegrid.io/course/CS-200
+LING 581	Computational Linguistics	3	LING571/LING572/CS200/CS160		PASS	6	SP	Typical terms from supplied 2026–27 catalog extract: Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+STAT 520	Applied Multivariate Analysis	3	STAT350B		PASS	7	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/STAT-520
+STAT 550	Applied Probability	3	MATH151,MATH254		PASS	5	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/STAT-550
+STAT 560	Sample Surveys	3	STAT550/STAT551A		PASS	7		No term-level evidence in the bundled snapshot.	https://coursegrid.io/course/STAT-560
+STAT 575	Actuarial Modeling	3	STAT550/STAT551A		PASS	7	SP	Schedule mirror: SP27.	https://coursegrid.io/course/STAT-575
+RWS 100	Rhetoric of Written Argument	3	@WRITEPLACE		C-	1	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/RWS-100
+RWS 200	Rhetoric of Written Arguments in Context	3	RWS100:C-		C-	2	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/RWS-200
+COMM 103	Oral Communication	3			C-	1	FA,SP	Typical terms from supplied 2026–27 catalog extract: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+MUSIC 151	Introduction to Music	3			PASS	2	FA,SP	Typical terms from supplied 2026–27 catalog extract: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+PHIL 101	Introduction to Philosophy: Ethics	3			PASS	3	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/PHIL-101
+HIST 109	American History to Reconstruction	3			PASS	1	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/HIST-109
+HIST 110	American History Since the Civil War	3			PASS	3	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/HIST-110
+SOC 101	Introductory Sociology: The Study of Society	3			PASS	2	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/SOC-101
+POL S 101	Introduction to American Politics in Global Perspective	3			PASS	2	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/POL-S-101
+POL S 102	Introduction to American and California Government and Politics	3			PASS	2	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/POL-S-102
+ASTR 101	Principles of Astronomy	3			PASS	2	FA,SP,SU	Typical terms from supplied 2026–27 catalog extract: Fall/Spring/Summer	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+ASTR 109	Astronomy Laboratory	1		ASTR101	PASS	2	FA,SP	Typical terms from supplied 2026–27 catalog extract: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+BIOL 100	General Biology	3			PASS	3	FA,SP,SU	Typical terms from supplied 2026–27 catalog extract: Fall/Spring/Summer	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+AFRAS 170A	Afro-American History to 1865	3			PASS	4	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/AFRAS-170A
+AFRAS 170B	Afro-American History from 1865 to Present	3			PASS	4	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/AFRAS-170B
+ASTR 310	Astrobiology and the Search for Extraterrestrial Life	3	@JUNIOR,ASTR101/BIOL100		PASS	6	FA,SP	Typical terms from supplied 2026–27 catalog extract: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+HUM 411	Understanding Evil	3	@JUNIOR		PASS	6	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/HUM-411
+GEOG 324	Latin America	3	@JUNIOR		PASS	7	SP	Typical terms from supplied 2026–27 catalog extract: Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+RWS 305W	Writing in Various Settings	3	@JUNIOR,RWS100:C-,RWS200:C-,COMM103:C-		C	7	FA,SP	Schedule mirror: FA26, SP27.	https://coursegrid.io/course/RWS-305W
+ART 258	Introduction to Art History I	3			PASS	5	FA,SP	Catalog typical terms: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+DANCE 181	Introduction to Dance	3			PASS	5	FA,SP	Catalog typical terms: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+JMS 210	Digital Literacy	3			PASS	5	FA,SP,SU	Catalog typical terms: Fall/Spring/Summer	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+TFM 160	Cinema as Art	3			PASS	5	FA,SP,SU	Catalog typical terms: Fall/Spring/Summer	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+THEA 100	The Art of Theatre	3			PASS	5	FA,SP,SU	Catalog typical terms: Fall/Spring/Summer	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+THEA 120	Heritage of Storytelling	3			PASS	5	FA,SP	Catalog typical terms: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+CON E 101	Construction and Culture	3			PASS	5	FA,SP	Catalog typical terms: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+ENV S 100	Environmental Sciences	3			PASS	5	FA,SP	Catalog typical terms: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+GEOG 101	Earth’s Physical Environment	3			PASS	5	FA,SP	Catalog typical terms: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+GEOL 100	Planet Earth	3			PASS	5	FA,SP,SU	Catalog typical terms: Fall/Spring/Summer	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+GEOL 104	Earth Science	3			PASS	5	FA,SP	Catalog typical terms: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+MUSIC 345	Music Cultures of the World	3	@JUNIOR		PASS	5	FA,SP,SU	Catalog typical terms: Fall/Spring/Summer	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+REL S 338	Buddhism	3	@JUNIOR		PASS	5	FA,SP	Catalog typical terms: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+PUB 350W	Writing for Public Service and Social Change	3	@JUNIOR,RWS100:C-,RWS200:C-,COMM103:C-		C	5	FA,SP	Catalog typical terms: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
+REL S 396W	Writing on Religion	3	@JUNIOR,RWS100:C-,RWS200:C-,COMM103:C-		C	5	FA,SP	Catalog typical terms: Fall/Spring	https://catalog.sdsu.edu/content.php?catoid=12&navoid=1184&print
